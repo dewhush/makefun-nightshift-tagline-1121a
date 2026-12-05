@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-// Verified: 91 chars, 13 words, no trailing newline.
-const line = 'Nightshift counts every x402 agent payment on-chain; wrong numbers get corrected in public.';
+// Verified: 99 chars, 13 words, no trailing newline.
+const line = 'Nightshift counts the real x402 agent-payments economy on-chain; wrong numbers corrected in public.';
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', line);
